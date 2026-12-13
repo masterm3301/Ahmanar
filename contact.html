@@ -2,129 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact — Ahmanar</title>
-<meta name="description" content="Get in touch with the Ahmanar team — questions, ideas, partnerships, or joining as a local host.">
-<link rel="icon" type="image/png" href="logo.png">
-<link rel="stylesheet" href="css/styles.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Amanar</title>
+<meta name="description" content="Questions, ideas, partnerships or press: write to the Amanar team.">
+<link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<!-- ===================== NAV ===================== -->
-<header>
-  <div class="container">
-    <nav>
-      <a class="brand" href="index.html">
-        <img src="logo.png" alt="Ahmanar logo">
-        ahmanar
-      </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="destinations/index.html">Destinations</a></li>
-        <li><a href="community.html">Community</a></li>
-        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
-        <li><a class="btn btn-primary" href="index.html#download">Get the app</a></li>
-      </ul>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </nav>
-  </div>
-</header>
-
-<!-- ===================== HERO ===================== -->
-<section class="page-hero">
-  <div class="container">
-    <span class="eyebrow">Contact</span>
-    <h1>Say salam 👋</h1>
-    <p>Questions, ideas, partnerships, press — we read everything and reply fast.</p>
-  </div>
-</section>
-
-<!-- ===================== EMAIL CTA ===================== -->
-<section style="text-align: center; padding-top: 56px;">
-  <div class="container reveal">
-    <a class="btn btn-primary btn-lg" href="mailto:mastermajidosse@gmail.com?subject=Hello%20Ahmanar">✉️ &nbsp;Email us</a>
-    <p style="color: var(--ink-soft); margin-top: 18px; font-size: 0.95rem;">Opens your mail app — or write to us directly at <strong>mastermajidosse@gmail.com</strong>.</p>
-    <div class="section-cta">
-      <a class="btn btn-ghost" href="#">Instagram</a>
-      &nbsp;
-      <a class="btn btn-ghost" href="#">TikTok</a>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== FAQ ===================== -->
-<section>
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">FAQ</span>
-      <h2>Quick answers</h2>
-    </div>
-    <div class="faq reveal">
-      <details>
-        <summary>Is Ahmanar free?</summary>
-        <p>Yes — downloading Ahmanar and joining the community is free. Some experiences booked through the app may be paid, and that money goes to the local hosts who run them.</p>
-      </details>
-      <details>
-        <summary>When does the app launch?</summary>
-        <p>We're building the first version right now. Email us and we'll add you to the early-access list — you'll be the first to know.</p>
-      </details>
-      <details>
-        <summary>How do I become a local host?</summary>
-        <p>Send us an email with your city and what you'd love to share — a walk, a meal, a hike, a craft. We verify every host personally before they go live.</p>
-      </details>
-      <details>
-        <summary>Which cities does Ahmanar cover?</summary>
-        <p>We're launching with Marrakech, Fes, Chefchaouen, Essaouira, the Atlas Mountains, and the Sahara around Merzouga — with more cities and regions coming soon.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== FOOTER ===================== -->
-<footer>
-  <div class="container">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a class="brand" href="index.html">
-          <img src="logo.png" alt="Ahmanar logo">
-          ahmanar
-        </a>
-        <p>Travel, meet people, and enjoy Morocco. Your ultimate travel companion, made with ❤️ in Morocco.</p>
-      </div>
-      <div class="footer-links">
-        <div>
-          <h5>Explore</h5>
-          <ul>
-            <li><a href="about.html">About Ahmanar</a></li>
-            <li><a href="destinations/index.html">Destinations</a></li>
-            <li><a href="community.html">Community</a></li>
-          </ul>
-        </div>
-        <div>
-          <h5>App</h5>
-          <ul>
-            <li><a href="index.html#download">Download</a></li>
-            <li><a href="index.html#how">How it works</a></li>
-          </ul>
-        </div>
-        <div>
-          <h5>Contact</h5>
-          <ul>
-            <li><a href="mailto:mastermajidosse@gmail.com">Email us</a></li>
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">TikTok</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="copyright">© 2026 Ahmanar. All rights reserved. Bslama, see you in Morocco! 🇲🇦</div>
-  </div>
-</footer>
-
-<script src="js/main.js"></script>
-
+<header id="site-header"></header>
+<main id="main">
+<div class="page-head"><h1>Say salam</h1><p class="lead">Questions, ideas, partnerships, press: we read everything.</p></div>
+<section class="panel"><div class="two-col">
+<form class="form" data-kind="contact" data-thanks="Thank you! We got your message and will get back to you."><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+<label>Message<textarea name="message" required maxlength="3000"></textarea></label>
+<p class="form-note" role="alert"></p><button class="btn" type="submit" style="align-self:flex-start">Send message</button>
+<p class="small-text muted">Or email <a href="mailto:mastermajidosse@gmail.com">mastermajidosse@gmail.com</a></p></form>
+<div><h2 style="font-size:30px;margin-bottom:12px">Quick answers</h2>
+<details open><summary>Is Amanar free?</summary><p>Creating an account is free, and so are some experiences. For the others, you see the price before you join and pay your host on the day.</p></details>
+<details><summary>Can I leave a group after joining?</summary><p>Yes, any time before it starts. Open the experience and choose “Leave this group”, and your spot opens up for someone else.</p></details>
+<details><summary>How do I become a local host?</summary><p>Tell us your city and what you'd love to share on the <a href="host.html">host page</a>. We talk to every host personally before anything goes live.</p></details>
+<details><summary>When does the app launch?</summary><p>We're building the first version now. Leave your email <a href="index.html#app">on the homepage</a> and you'll be the first to know. Until then, everything works here on the website.</p></details>
+</div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<noscript><p style="padding:24px;text-align:center">Amanar needs JavaScript to show experiences.</p></noscript>
+<script src="js/vendor/supabase.js"></script>
+<script type="module" src="js/form-page.js"></script>
 </body>
 </html>

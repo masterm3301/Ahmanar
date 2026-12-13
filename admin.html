@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin — Amanar</title>
+<meta name="description" content="Post experiences and read messages.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main id="main">
+<div id="admin" hidden><div class="page-head" style="padding-bottom:24px"><h1>Admin</h1>
+<div class="row"><div class="filters" id="tabs"><button type="button" data-tab="experiences" aria-pressed="true">Experiences</button><button type="button" data-tab="inbox" id="tab-inbox" aria-pressed="false">Inbox</button></div></div></div>
+<section class="panel tight" id="experiences" style="margin-top:0"><div class="split"><h2 style="font-size:32px">Experiences</h2><button class="btn" type="button" id="new">New experience</button></div><div id="samples"></div><div id="list"></div></section>
+<section class="panel tight" id="inbox" style="margin-top:0" hidden><h2 style="font-size:32px;margin-bottom:24px">Inbox</h2><div id="inbox-list"></div></section></div>
+<dialog id="editor" aria-labelledby="editor-title"><h2 id="editor-title" style="font-size:30px;margin-bottom:24px">New experience</h2>
+<form class="form" id="experience-form">
+<label>Title<input name="title" required minlength="4" maxlength="90"></label>
+<label>Short summary<textarea name="summary" required maxlength="300" style="min-height:72px"></textarea></label>
+<label>Full description<textarea name="description" maxlength="4000" style="min-height:160px"></textarea></label>
+<div class="two"><label>City<select name="city_slug" required></select></label><label>Activity<select name="activity" required></select></label></div>
+<div class="two"><label>Date and time<input type="datetime-local" name="starts_at" required><small>Morocco time</small></label><label>How long<input name="duration_label" required maxlength="30" placeholder="3 h"></label></div>
+<div class="two"><label>Group size<input type="number" name="group_size" required min="2" max="30"></label><label>Price per person (MAD)<input type="number" name="price_mad" required min="0" max="50000"><small>0 means free</small></label></div>
+<label>Meeting point<textarea name="meeting" maxlength="500" style="min-height:72px"></textarea><small>Only people who joined can see this.</small></label>
+<label>What's included<textarea name="included" style="min-height:90px"></textarea><small>One per line</small></label>
+<div class="two"><label>Host name<input name="host_name" required minlength="2" maxlength="60"></label><label>Label on the photo<input name="badge" maxlength="30" placeholder="Beginner friendly"></label></div>
+<label>About the host<textarea name="host_bio" maxlength="400" style="min-height:72px"></textarea></label>
+<label>Photo<input type="file" name="photo" accept="image/*"></label><div id="photo-now"></div>
+<label>Status<select name="status"><option value="published">Published</option><option value="draft">Draft, only admins see it</option><option value="cancelled">Cancelled</option></select></label>
+<label class="check"><input type="checkbox" name="is_sample">This is only an example, not a real date</label>
+<p class="form-note" role="alert"></p><div class="row"><button class="btn" type="submit">Save</button><button class="btn pale" type="button" id="cancel-edit">Close</button></div>
+</form></dialog>
+</main>
+<footer id="site-footer"></footer>
+<noscript><p style="padding:24px;text-align:center">Amanar needs JavaScript to show experiences.</p></noscript>
+<script src="js/vendor/supabase.js"></script>
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

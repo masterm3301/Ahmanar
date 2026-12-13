@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Host an experience — Amanar</title>
+<meta name="description" content="Share what you love with travelers in Morocco and earn from every group.">
+<link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main id="main">
+<div class="page-head"><h1>Share your corner of Morocco</h1><p class="lead">A walk, a meal, a hike, a craft. Tell us what you'd like to do and we'll help you build a group around it.</p></div>
+<section class="panel"><div class="two-col">
+<form class="form" data-kind="host" data-thanks="Thank you! We got your idea and will get back to you."><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+<label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+<label>City or village<input name="city" required maxlength="80"></label>
+<label>What would you like to share?<textarea name="message" required maxlength="3000" placeholder="For example: a morning walk through the Fès medina for 6 people, ending with breakfast at my family's house."></textarea></label>
+<p class="form-note" role="alert"></p><button class="btn" type="submit" style="align-self:flex-start">Send my idea</button></form>
+<div class="tiles"><div class="tile"><h3>1. Tell us your idea</h3><p>A few lines are enough. Travelers with a plan are welcome too.</p></div><div class="tile"><h3>2. We talk</h3><p>We contact you, agree on the details, the group size and a fair price.</p></div><div class="tile"><h3>3. We post it</h3><p>The Amanar team publishes your experience, and people start joining.</p></div><div class="tile"><h3>4. You host</h3><p>Meet your group and do what you love. They pay you on the day.</p></div></div>
+</div></section>
+</main>
+<footer id="site-footer"></footer>
+<noscript><p style="padding:24px;text-align:center">Amanar needs JavaScript to show experiences.</p></noscript>
+<script src="js/vendor/supabase.js"></script>
+<script type="module" src="js/form-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiences — Amanar</title>
+<meta name="description" content="Find a small group to join in Morocco: hiking, surf, food, desert, culture and music.">
+<link rel="icon" type="image/svg+xml" href="images/icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main id="main">
+<div class="page-head"><h1>Find your group</h1><p class="lead">Every experience here is open to join. Times are shown in Morocco time.</p></div>
+<form class="search flat" id="search" action="experiences.html" role="search">
+<label>Where<input type="text" name="where" placeholder="Marrakech, Atlas…"></label>
+<label>When<select name="when"><option value="">Any time</option><option value="weekend">This weekend</option><option value="7">Next 7 days</option><option value="30">Next 30 days</option></select></label>
+<label>Activity<select name="activity"><option value="">Any activity</option><option value="hiking">Hiking</option><option value="surf">Surf</option><option value="food">Food &amp; cooking</option><option value="desert">Desert</option><option value="culture">Culture</option><option value="nightlife">Nightlife</option></select></label>
+<label>Joining as<select name="party"><option value="1">Just me</option><option value="2">2 people</option><option value="3">3 people</option><option value="4">4 people</option><option value="5">5 people</option></select></label>
+<button class="btn" type="submit">Find a group</button>
+</form>
+<section class="panel tight"><p class="muted" id="count" role="status" style="margin-bottom:20px"></p><div id="results"><p class="muted">Loading…</p></div></section>
+</main>
+<footer id="site-footer"></footer>
+<noscript><p style="padding:24px;text-align:center">Amanar needs JavaScript to show experiences.</p></noscript>
+<script src="js/vendor/supabase.js"></script>
+<script type="module" src="js/experiences.js"></script>
+</body>
+</html>

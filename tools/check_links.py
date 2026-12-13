@@ -11,7 +11,7 @@ for page in pages:
         url = m.group(1)
         if url.startswith(("http://", "https://", "mailto:", "#")):
             continue
-        path_part = url.split("#")[0]
+        path_part = url.split("#")[0].split("?")[0]
         if not path_part:
             continue
         target = (page.parent / path_part).resolve()
